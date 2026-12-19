@@ -1,70 +1,70 @@
 VERSION=2
-ss-base/base-test.mrc
-ss-base/W06D3-26_BEECH - SWEET SPOT BASE VOL 01 02.mrc
-ss-base/W02D5-Hun.mrc
-ss-base/W02D2-Peti.mrc
-ss-base/W03D4-Carpathian_Peak +2.mrc
-ss-base/W06D2-Volunteer.mrc
-ss-base/W06D1-Peti.mrc
-ss-base/W04D5-Talla_+3.mrc
-ss-base/W02D4-Clark.mrc
-ss-base/W03D5-June_-1.mrc
-ss-base/W01D4-week_13 day 3.mrc
-ss-base/W05D2-Peti.mrc
-ss-base/W01D3-Ebbetts.mrc
-ss-base/W02D1-3x14x3030_@ 120%40% Taylor-2.mrc
-ss-base/W05D4-Leconte.mrc
-ss-base/W03D1-Bluebell.mrc
-ss-base/W03D3-Jepson.mrc
-ss-base/W05D3-2_5_Lamarck - sweet spot base.vol.02.mrc
-ss-base/W06D4-SPB(LV)-W8-c.Andrews.mrc
-ss-base/W04D1-Mills.mrc
-ss-base/W02D3-TT_1hr 3x12min FTP Sustained Power.mrc
-ss-base/W01D1-Ramp_Test_TR.mrc
-ss-base/W06D5-Tone_the Boarstone.mrc
-ss-base/W03D2-Peti.mrc
-ss-base/W04D2-Peti.mrc
-ss-base/W04D4-_Mary Austin -1 .mrc
-ss-base/W04D3-2_5_Lamarck - sweet spot base.vol.02.mrc
-ss-base/W05D1-Spencer_+2.mrc
-ss-base/W05D5-Wri_Pe -1.mrc
-ss-base/W01D5-Gei.mrc
-ss-base/W01D2-Peti.mrc
+beginner/W01D1-Endurance-+Recovery50min.mrc
+beginner/W01D2-Endurance-+Recovery1hr.mrc
+beginner/W01D3-Endurance-1.0hr.mrc
+beginner/W02D1-Low-Tempo4x5min.mrc
+beginner/W02D2-Low-Tempo3x8min.mrc
+beginner/W02D3-Endurance-1.0hr.mrc
+beginner/W03D1-Sweet-Spot4x5min.mrc
+beginner/W03D2-Tempo-2x12min.mrc
+beginner/W03D3-Endurance-1.0hr.mrc
+beginner/W03D4-Endurance-+Recovery50min.mrc
+beginner/W04D1-Sweet-Spot3x8min.mrc
+beginner/W04D2-Tempo-3x10min.mrc
+beginner/W04D3-Endurance-1hr15min.mrc
+beginner/W04D4-Endurance-1.0hr.mrc
+beginner/W05D1-Tempo-withSS5x-3+3-min.mrc
+beginner/W05D2-Tempo-4x8min,rest3min.mrc
+beginner/W05D3-Endurance-1hr15min.mrc
+beginner/W05D4-Endurance-1.0hr.mrc
 beginner/training-3min.mrc
-beginner/W05D4-Endurance_1.0 hr.mrc
-beginner/W04D2-Tempo_3x10 min.mrc
-beginner/W01D1-Endurance_+ Recovery 50 min.mrc
-beginner/W03D4-Endurance_+ Recovery 50 min.mrc
-beginner/W03D2-Tempo_2x12 min.mrc
-beginner/W02D2-Low_Tempo 3x8 min.mrc
-beginner/W04D4-Endurance_1.0 hr.mrc
-beginner/W02D1-Low_Tempo 4x5 min.mrc
-beginner/W01D3-Endurance_1.0 hr.mrc
-beginner/W04D1-Sweet_Spot 3x8 min.mrc
-beginner/W05D1-Tempo_with SS 5x(3+3) min.mrc
-beginner/W03D1-Sweet_Spot 4x5 min.mrc
-beginner/W05D3-Endurance_1 hr 15 min.mrc
-beginner/W01D2-Endurance_+ Recovery 1 hr.mrc
-beginner/W02D3-Endurance_1.0 hr.mrc
-beginner/W05D2-Tempo_4x8 min, rest 3 min.mrc
-beginner/W03D3-Endurance_1.0 hr.mrc
-beginner/W04D3-Endurance_1 hr 15 min.mrc
-time-crunched-ftp-builder/W05D3-22_- Threshold Development.mrc
-time-crunched-ftp-builder/W04D1-15_- Intermittent.mrc
-time-crunched-ftp-builder/W06D1-24_- Foundation.mrc
-time-crunched-ftp-builder/W01D2-4_- Tempo.mrc
-time-crunched-ftp-builder/W05D1-19_- Foundation.mrc
-time-crunched-ftp-builder/W01D4-2_- Strength.mrc
-time-crunched-ftp-builder/W03D3-11_- Strength.mrc
-time-crunched-ftp-builder/W06D3-27_- Threshold Development.mrc
-time-crunched-ftp-builder/W04D2-14_- Foundation.mrc
-time-crunched-ftp-builder/W02D2-5_- Foundation.mrc
-time-crunched-ftp-builder/W02D1-8_- Tempo.mrc
-time-crunched-ftp-builder/W06D2-25_- Threshold Development.mrc
-time-crunched-ftp-builder/W01D3-1_- Foundation.mrc
-time-crunched-ftp-builder/W03D2-10_- Foundation.mrc
-time-crunched-ftp-builder/W01D1-Ramp_Test_TR.mrc
-time-crunched-ftp-builder/W02D3-6_- Strength.mrc
-time-crunched-ftp-builder/W05D2-20_- Threshold Development.mrc
-time-crunched-ftp-builder/W04D3-17_- Tempo.mrc
-time-crunched-ftp-builder/W03D1-13_- Tempo.mrc
+ss-base/W01D1-Ramp-Test-TR.mrc
+ss-base/W01D2-Peti.mrc
+ss-base/W01D3-Ebbetts.mrc
+ss-base/W01D4-week-13day3.mrc
+ss-base/W01D5-Gei.mrc
+ss-base/W02D1-3x14x3030-@12040Taylor-2.mrc
+ss-base/W02D2-Peti.mrc
+ss-base/W02D3-TT-1hr3x12minFTPSustainedPower.mrc
+ss-base/W02D4-Clark.mrc
+ss-base/W02D5-Hun.mrc
+ss-base/W03D1-Bluebell.mrc
+ss-base/W03D2-Peti.mrc
+ss-base/W03D3-Jepson.mrc
+ss-base/W03D4-Carpathian-Peak+2.mrc
+ss-base/W03D5-June-1.mrc
+ss-base/W04D1-Mills.mrc
+ss-base/W04D2-Peti.mrc
+ss-base/W04D3-2-5-Lamarck-sweetspotbase.vol.02.mrc
+ss-base/W04D4-MaryAustin-1.mrc
+ss-base/W04D5-Talla-+3.mrc
+ss-base/W05D1-Spencer-+2.mrc
+ss-base/W05D2-Peti.mrc
+ss-base/W05D3-2-5-Lamarck-sweetspotbase.vol.02.mrc
+ss-base/W05D4-Leconte.mrc
+ss-base/W05D5-Wri-Pe-1.mrc
+ss-base/W06D1-Peti.mrc
+ss-base/W06D2-Volunteer.mrc
+ss-base/W06D3-26-BEECH-SWEETSPOTBASEVOL0102.mrc
+ss-base/W06D4-SPB-LV-W8-c.Andrews.mrc
+ss-base/W06D5-Tone-theBoarstone.mrc
+ss-base/base-test.mrc
+time-crunched-ftp-builder/W01D1-Ramp-Test-TR.mrc
+time-crunched-ftp-builder/W01D2-4-Tempo.mrc
+time-crunched-ftp-builder/W01D3-1-Foundation.mrc
+time-crunched-ftp-builder/W01D4-2-Strength.mrc
+time-crunched-ftp-builder/W02D1-8-Tempo.mrc
+time-crunched-ftp-builder/W02D2-5-Foundation.mrc
+time-crunched-ftp-builder/W02D3-6-Strength.mrc
+time-crunched-ftp-builder/W03D1-13-Tempo.mrc
+time-crunched-ftp-builder/W03D2-10-Foundation.mrc
+time-crunched-ftp-builder/W03D3-11-Strength.mrc
+time-crunched-ftp-builder/W04D1-15-Intermittent.mrc
+time-crunched-ftp-builder/W04D2-14-Foundation.mrc
+time-crunched-ftp-builder/W04D3-17-Tempo.mrc
+time-crunched-ftp-builder/W05D1-19-Foundation.mrc
+time-crunched-ftp-builder/W05D2-20-ThresholdDevelopment.mrc
+time-crunched-ftp-builder/W05D3-22-ThresholdDevelopment.mrc
+time-crunched-ftp-builder/W06D1-24-Foundation.mrc
+time-crunched-ftp-builder/W06D2-25-ThresholdDevelopment.mrc
+time-crunched-ftp-builder/W06D3-27-ThresholdDevelopment.mrc
